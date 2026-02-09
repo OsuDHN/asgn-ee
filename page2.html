@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+    
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+
+header {
+	display: flex;
+	justify-content: flex-end;
+	height: 100px;
+	margin-bottom: 10px;
+	background-color: #21384C;
+	margin-bottom: 10px;
+	grid-area: header;
+    }     
+    
+nav {
+        background-color: lightcyan;
+        margin-bottom: 10px; 
+	grid-area: nav;
+	}
+main {
+	background-color: #416788;
+	margin-bottom: 10px;
+	grid-area: main;
+	border: thick solid #416788;
+    } 
+    
+article {
+	background-color: #80AEC2;
+	margin-bottom: 10px;
+	grid-area: article;
+    }
+	section {
+		background-color:;
+		grid-area: section;
+	}
+footer {
+	background-color: #21384C;
+	grid-area: footer;
+	display: flex;
+	justify-content: center;
+    }    
+    
+p {
+	font-size: 95%;
+	line-height: 125%;
+	padding-top: 19px;
+	padding-right: 19px;
+	padding-bottom: 19px;
+	padding-left: 19px;
+	font-family: Georgia, "Georgia Bold", "Georgia Bold Italic", "Georgia Italic";
+	color: #FFFFFF;
+    } 
+blockquote {
+	font-size: 116%;
+	line-height: 143%;
+	font-family: Georgia, "Georgia Bold", "Georgia Bold Italic", "Georgia Italic";
+	color: #173B5C;
+    }    
+    
+h4 {
+	font-size: 22px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+	font-style: normal;
+	height: 0px;
+	text-align: center;
+	color: #FFFFFF;
+	text-decoration: none;
+    }
+    
+h6 {
+        font-size: 105%;
+    }
+	.white {
+		color: white;
+	}    
+	.lightblue {
+		color:#87BBD3;
+	}
+.topnav {
+	overflow: hidden;
+	background-color: #53A0C8;
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+	font-style: normal;
+	font-variant: small-caps;
+	color: #FFFFFF;
+	border-width: thick;
+	border-style: double;
+} /* This was the code I borrowed from w3schools */
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+	background-color: #70B4D3;
+	color: #000000;
+}
+
+.topnav a.active {
+	background-color: #0B4F6C;
+	color: #FFFFFF;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 784px) { /* This was the code I borrowed from w3schools */
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { /* This was the code I borrowed from w3schools */
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+fig {
+	color: #F2F5F8;
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+	text-align: left;
+	}
+h3 {
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+	font-size: 19px;
+}
+}
+
+	@media screen and (min-width:784px){ /* This is where I'll put most of the responsive rules we've covered weeks 1-4 */
+	#wrapper {
+		display: grid;
+		grid-template-areas:
+			'header header header header header'
+			'nav nav nav nav nav'
+			'main main main main article'
+			'footer footer footer footer footer';
+	}
+	}
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+<header><img src="links/wordmark-logo-2.svg"/></header>
+<nav class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="page2.html">About</a>
+  <a href="page3.html">Recommended Readings</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+    </nav>
+    
+<main>
+	
+	<h3 class="white">April Greiman: A Pioneer of Digital and Postmodern Graphic Design</h3>
+    <img src="links/vertigo-1979-artwork.jpg" width="100%"/>
+	<fig class="white">Identity, business cards, hang tags, and postcards for Vertigo, 1979</fig>
+         
+    <br /><br /><br /><h4>Background and Education</h4>
+    <p>April Greiman grew up in the busy state of New York City from 1966 all the way to the mid 1970’s, studying graphic design at the Kansas City Art Institute and the Basel school of design. She played a major role when it came to transforming graphic design during the late twentieth century. Greiman explored many uses, meanings and techniques to elevate a flat, two-dimensional surface to third dimensional space. Her experimental approaches towards typography, color, and technology helped define postmodern graphic design and expanded what design could communicate even further. </p>
+
+	<br />
+    <h4>Experimentation Beyond Modernism</h4>
+    <p>Greiman is closely associated with New Wave and postmodern design. Her work often features layered imagery, vibrant colors, and unconventional typography that treats text as a visual element rather than a purely functional one. Letters stretch, overlap, and interact with images, creating compositions that invite viewers to explore rather than quickly consume information. This approach challenged the assumption that design must always be straightforward to be effective, providing a definite message visually to strike attention.</p>
+
+    <p>Before Greiman’s influence, much of graphic design was shaped by Swiss modernism, which emphasized clean layouts, strict grids, and objective communication. While these principles valued legibility and structure, Greiman believed they limited emotional expression. Instead of adhering to rigid rules, she embraced intuition and experimentation, allowing her work to feel more dynamic and immersive. </p>
+
+	<br />
+    <h4>A Legacy of Innovation and Change</h4>
+    <p>This shift reflected a broader cultural move away from uniformity and toward individual voice, meaning that it opened many doors and expanded the boundaries to advocate for the importance of the Apple Macintosh in graphic design. She demanded to have much more representation, recognition, and influence of woman designers, not only just herself. They continued and contributed greatly for many other female designers and the gender landscape when it comes to the community of graphic design.</p> 
+	
+	<p>April Greiman’s influence continues to shape contemporary graphic design. By embracing technology, breaking away from strict modernist conventions, and prioritizing personal expression, she helped redefine the role of the designer. Her work demonstrated that graphic design can be both communicative and expressive, proving that innovation often comes from challenging established norms.</p>
+  </main>
+
+<article>
+    <br /><blockquote>"I refer to myself as a transmedia artist and designer. My practice is hybrid, a combination of different disciplines and media: graphic design, photography, color consulting, and typography. <br /><br />I  found the computer to be the first really smart tool that I felt was a co-creative. It allowed me to explore areas that I hadn’t."<br /><br /> I said, for me, the computer, particularly a Macintosh, was just another pencil, another way to make marks and to express your ideas visually.<br /><br />
+		<em>From Moma.org</em></blockquote>
+	
+	<br />
+	<fig class="white">The Modern Poster, 1985</fig>
+	<img src="links/the-modern-poster.jpg" width="100%"/><br /><br />
+	<fig class="white">Pacific Wave, 1987</fig>
+	<img src="links/april-greiman-scientific-wave-design.jpg" width="100%"/>
+	<iframe width="100%" src="https://www.youtube.com/embed/bWH2ouWJd4c?si=7svQVd8Ir2UlUPGb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </article>
+	<section>
+	
+	</section>
+    
+<footer class="white">
+    <h6>ASGN-E, Daisy Nguyen</h6>
+    </footer>
+
+</div><!-- This ends the "wrapper"-->
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+
+</html>

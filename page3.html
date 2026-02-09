@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+    
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+
+header {
+	display: flex;
+	justify-content: flex-end;
+	height: 100px;
+	margin-bottom: 10px;
+	background-color: #21384C;
+	margin-bottom: 10px;
+	grid-area: header;
+    }     
+    
+nav {
+        background-color: lightcyan;
+        margin-bottom: 10px; 
+	grid-area: nav;
+	}
+main {
+	background-color: #416788;
+	margin-bottom: 10px;
+	grid-area: main;
+	border: medium solid #416788;
+    } 
+    
+article {
+background-color: #80AEC2;
+	margin-bottom: 10px;
+	grid-area: article;
+    }
+	section {
+		background-color:;
+		grid-area: section;
+	}
+footer {
+	background-color: #21384C;
+	grid-area: footer;
+	display: flex;
+	justify-content: center;
+    }    
+    
+p {
+	font-size: 95%;
+	line-height: 125%;
+	padding-top: 19px;
+	padding-right: 19px;
+	padding-bottom: 19px;
+	padding-left: 19px;
+	font-family: Georgia, "Georgia Bold", "Georgia Bold Italic", "Georgia Italic";
+	color: #FFFFFF;
+    } 
+blockquote {
+	font-size: 110%;
+	line-height: 143%;
+	font-family: Georgia, "Georgia Bold", "Georgia Bold Italic", "Georgia Italic";
+	color: #173B5C;
+    }    
+    
+h4 {
+	font-size: 22px;
+	font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+	font-style: normal;
+	height: 0px;
+	text-align: center;
+	color: #FFFFFF;
+    }
+    
+h6 {
+        font-size: 105%;
+    }
+    .white {
+		color: white;
+	}    
+.topnav {
+	overflow: hidden;
+	background-color: #53A0C8;
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+	font-style: normal;
+	font-variant: small-caps;
+	color: #FFFFFF;
+	border-width: thick;
+	border-style: double;
+} /* This was the code I borrowed from w3schools */
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+	background-color: #70B4D3;
+	color: #000000;
+}
+
+.topnav a.active {
+	background-color: #0B4F6C;
+	color: #FFFFFF;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 784px) { /* This was the code I borrowed from w3schools */
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { /* This was the code I borrowed from w3schools */
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+fig {
+	color: #F2F5F8;
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+	text-align: left;
+	font-size: small;
+	}
+}
+
+	@media screen and (min-width:784px){ /* This is where I'll put most of the responsive rules we've covered weeks 1-4 */
+	#wrapper {
+		display: grid;
+		grid-template-areas:
+			'header header header header header'
+			'nav nav nav nav nav'
+			'main main main main article'
+			'footer footer footer footer footer';
+	}
+	}
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+<header><img src="links/wordmark-logo-2.svg"/></header>
+<nav class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="page2.html">About</a>
+  <a href="page3.html">Recommended Readings</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+    </nav>
+    
+<main>
+         
+    <h4>Recommended Reading</h4>
+    <p>April Greiman grew up in the busy state of New York City from 1966 all the way to the mid 1970’s, studying graphic design at the Kansas City Art Institute and the Basel school of design. She played a major role when it came to transforming graphic design during the late twentieth century. Greiman explored many uses, meanings and techniques to elevate a flat, two-dimensional surface to third dimensional space. Her experimental approaches towards typography, color, and technology helped define postmodern graphic design and expanded what design could communicate even further. </p>
+	
+	<br />
+	<ul class="white">
+		<li>Celebrating women in design: April Greiman. (2024). Opusdesign.us. https://www.opusdesign.us/wordcount/celebrating-women-in-design-april-greiman</li><br />
+		<li>Heller, S. (1998, September 1). 1998 AIGA Medalist: April Greiman | AIGA. Www.aiga.org. https://www.aiga.org/membership-community/aiga-awards/1998-aiga-medalist-april-greiman</li><br />
+		<li>Express, A. (2023, March 29). Women in Design History: Defying Definition. Www.adobe.com. https://www.adobe.com/express/learn/blog/women-design-history-defying-definition</li><br />
+		<li>April Greiman | Cooper Hewitt, Smithsonian Design Museum. (2021). Cooperhewitt.org. https://www.cooperhewitt.org/tag/april-greiman/</li>
+	</ul>
+  
+  </main>
+
+<article>
+	<br />
+    <blockquote>"I was not interested in being a graphic designer ever, but I was always interested in being a fine artist and I was enamored with the idea of more dimensions, i.e., working in video technology, where you could have motion, space, and sound."<br /><br /><em>From Moma.org</em></blockquote><br />
+	<iframe width="100%" src="https://www.youtube.com/embed/l-IMxHjnZOo?si=7JZjyaQH0EADzqto" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </article>
+
+    
+<footer class="white">
+    <h6>ASGN-E, Daisy Nguyen</h6>
+    </footer>
+
+</div><!-- This ends the "wrapper"-->
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+
+</html>
